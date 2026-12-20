@@ -2,9 +2,11 @@ name: vegham_shop_owner
 description: Vegham Delivery shop owner portal for Android and iOS.
 publish_to: 'none'
 version: 1.0.0+1
+
 environment:
   sdk: '>=3.9.0 <4.0.0'
   flutter: '>=3.35.0'
+
 dependencies:
   flutter:
     sdk: flutter
@@ -14,14 +16,41 @@ dependencies:
   geolocator: ^14.0.2
   uuid: ^4.5.1
   geocoding: ^5.0.1
+
 dev_dependencies:
   flutter_test:
     sdk: flutter
   flutter_lints: ^5.0.0
+  flutter_launcher_icons: ^0.14.4
+  flutter_native_splash: ^2.4.7
+
+flutter_launcher_icons:
+  android: true
+  ios: false
+  image_path: "assets/images/app_logo.png"
+  min_sdk_android: 24
+  remove_alpha_ios: true
+
+flutter_native_splash:
+  color: "#064E3B"
+  image: assets/images/app_logo.png
+
+  android: true
+  ios: true
+  web: false
+
+  android_12:
+    color: "#064E3B"
+    image: assets/images/app_logo.png
+    icon_background_color: "#064E3B"
+
 flutter:
   uses-material-design: true
+
   assets:
     - assets/fonts/OFL.txt
+    - assets/images/
+
   fonts:
     - family: Inter
       fonts:
